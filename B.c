@@ -4,3 +4,5 @@ int main() {
     printf("HLLL\n");
     return 0;
 }
+
+scanf
